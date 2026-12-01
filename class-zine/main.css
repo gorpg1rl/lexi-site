@@ -87,7 +87,7 @@ main {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  padding: 0 100px;
+  padding: 0 100px; 
 }
 
 h3 {
@@ -165,5 +165,5 @@ h1{text-align: center;
   color: black;
   font-size: 18px;
   font-family: "Pixelify Sans", sans-serif;
-  p
+  padding: 20px;
 }
