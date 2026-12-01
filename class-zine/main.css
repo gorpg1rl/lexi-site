@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #7de3d0;
+  font-family: Helvetica, Arial, sans-serif;
+  color: black;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(199, 236, 231, 0.788);
+  padding: 10px 40px;
+  font-family: "Pixelify Sans", sans-serif;
+  position: relative;
+  z-index: 10;
+}
+
+.header a,
+.header button {
+  color: black;
+  text-decoration: none;
+  font: inherit;
+  font-size: 18px;
+  padding: 12px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.logo {
+  font-size: 25px !important;
+  font-weight: 700;
+}
+
+.header a:hover,
+.header button:hover {
+  background-color: rgb(12, 125, 154);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  min-width: 240px;
+  list-style: none;
+  background-color: #f57da9;
+  border: 1px solid black;
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu a {
+  display: block;
+  font-size: 16px;
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h3 {
+  padding: 8px 0;
+  font-family: "Pixelify Sans", sans-serif;
+   text-align: center;
+  font-size:30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px 16px;
+  margin-top: 16px;
+}
+
+.album {
+  color: black;
+  text-decoration: none;
+}
+
+.tile {
+  aspect-ratio: 1 / 1;
+  background-color: #f57da9;
+  transition: transform 0.25s;
+}
+
+.tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+.album:hover .tile {
+  transform: scale(1.07);
+}
+
+.caption {
+  margin-top: 10px;
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+
+@media (max-width: 700px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .header { padding: 10px 16px; }
+}
