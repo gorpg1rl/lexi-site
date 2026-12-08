@@ -1,5 +1,4 @@
 
-
 let keyDisplay = document.querySelector(".key-display");
 let synth;
 
@@ -24,19 +23,19 @@ async function playSound(event) {
 
 
   // Play a different note for each key
-  if (key === "n") {
+  if (key === "a, b, c, d, e, f, g") {
     synth.triggerAttackRelease("C#2", "8n");
   }
 
-  else if (key === "i") {
+  else if (key === "h, i, j, k, l, m, n") {
     synth.triggerAttackRelease("D4", "8n");
   }
 
-  else if (key === "k") {
+  else if (key === "o, p, q, r, s, t, u") {
     synth.triggerAttackRelease("A4", "8n");
   }
 
-  else if (key === "a") {
+  else if (key === "v, w, x, y, z") {
     synth.triggerAttackRelease("C5", "8n");
   }
 }
